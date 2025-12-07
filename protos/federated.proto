@@ -18,6 +18,7 @@ message ClientRegistrationRequest {
 
 message ClientRegistrationResponse {
   string message = 1;
+  string config_json = 2; // <-- ADDED: Server sends config to client
 }
 
 message GetLatestModelRequest {
